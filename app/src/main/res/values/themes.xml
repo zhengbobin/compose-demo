@@ -1,0 +1,4 @@
+<resources>
+    <!-- Compose 项目只需要一个空壳主题，界面全部由 MaterialTheme 接管（第 20 篇） -->
+    <style name="Theme.ComposeDemo" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
